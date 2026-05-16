@@ -1,0 +1,15 @@
+# Minimal extraction of the offending syntax from
+# stalwartlabs/spam-filter v2.0.4 lists/surbl-hashbl.toml.
+#
+# The value of `surbl-hashbl` uses curly braces wrapping bare strings —
+# valid only as an inline TABLE (which requires `key = value` pairs),
+# not as an array.  TOML 1.0 and 1.1 have no construct that matches
+# this syntax.
+
+[lookup]
+surbl-hashbl = { "0ven.io",
+"1drv.ms",
+"zz.gd" }
+
+[after-broken]
+key = "this entry comes after the broken section"

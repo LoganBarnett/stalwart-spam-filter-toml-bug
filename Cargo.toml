@@ -1,0 +1,12 @@
+[package]
+name = "stalwart-spam-filter-toml-bug"
+version = "0.1.0"
+edition = "2021"
+description = "Minimal reproducer for an invalid-TOML bug in stalwartlabs/spam-filter v2.x"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+# Stalwart's transitive parser of choice.
+toml_parser = "1"
+# Higher-level wrapper that surfaces the user-visible impact of the bug.
+toml_edit = "0.22"

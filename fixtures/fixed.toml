@@ -1,0 +1,10 @@
+# Same content as broken.toml but with the curly braces swapped for
+# square brackets, making the value a valid TOML array.
+
+[lookup]
+surbl-hashbl = [ "0ven.io",
+"1drv.ms",
+"zz.gd" ]
+
+[after-broken]
+key = "this entry comes after the (now-valid) section"
